@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TB6600HG")(type "KiCad")(uri "/home/kaloyan/Thesis-12g/CNC-PCB-Fabrication-Apparatus-Thesis-12th-Grade/Electrical-Schematics/Added-Libs/TB6600HG/2026-12-05_12-59-58.kicad_sym")(options "")(descr ""))
+)
